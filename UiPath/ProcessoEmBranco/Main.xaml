@@ -1,0 +1,155 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Main" VisualBasic.Settings="{x:Null}" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Data;assembly=System.Data.Common" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>UiPath.Database</x:String>
+      <x:String>UiPath.Database.Activities</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Xml.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.ExtractData</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>UiPath.Excel</x:String>
+      <x:String>UiPath.Excel.Model</x:String>
+      <x:String>UiPath.Excel.Activities.Business</x:String>
+      <x:String>UiPath.Platform.ResourceHandling</x:String>
+      <x:String>UiPath.Excel.Activities</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>UiPath.Database</AssemblyReference>
+      <AssemblyReference>UiPath.Database.Activities</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Reflection.MetadataLoadContext</AssemblyReference>
+      <AssemblyReference>System.Memory.Data</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.Xml</AssemblyReference>
+      <AssemblyReference>System.Data.SqlClient</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.CodeDom</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic.Forms</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic.Core</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Excel</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="1228,795.9999999999999" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <Sequence.Variables>
+      <Variable x:TypeArguments="ui:DatabaseConnection" Name="db_con" />
+    </Sequence.Variables>
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <ui:DatabaseConnect DisplayName="Connect to Database" sap:VirtualizedContainerService.HintSize="484,92" sap2010:WorkflowViewState.IdRef="DatabaseConnect_1" ProviderName="Microsoft.Data.SqlClient" ConnectionString="Data Source=LOCALHOST\SQLEXPRESS;Initial Catalog=produtosGoofish;Integrated Security=True;Encrypt=False" DatabaseConnection="[db_con]" />
+    <uix:NApplicationCard AttachMode="SingleWindow" CloseMode="Never" DisplayName="Use Browser Chrome: Que pechincha! Que pechincha! (de Xianyu)" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="484,681" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="Background" OpenMode="IfNotOpen" ScopeGuid="037be8ce-ad66-4d40-8a14-b78d85daf00e" Version="V2" WindowResize="Minimize">
+      <uix:NApplicationCard.Body>
+        <ActivityAction x:TypeArguments="x:Object">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Fazer" sap:VirtualizedContainerService.HintSize="450,440" sap2010:WorkflowViewState.IdRef="Sequence_2">
+            <Sequence.Variables>
+              <Variable x:TypeArguments="sd:DataTable" Name="Tabela_Produtos" />
+            </Sequence.Variables>
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <uix:NExtractData AppendResults="False" ContinueOnError="True" DataTable="[Tabela_Produtos]" DisplayName="Extracao_Produtos" ExtractDataSettings="&lt;Table xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xmlns:xsd='http://www.w3.org/2001/XMLSchema' Type='Structured' AddCvHeader='true' IsScrollEnabled='false'&gt;&#xD;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Column0' Name='url_imagem'&gt;&#xD;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xD;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xD;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xD;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;true&lt;/CanExtractSimilar&gt;&#xD;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xD;&#xA;&#x9;&lt;/Column&gt;&#xD;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Column1' Name='descricao_produto'&gt;&#xD;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xD;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xD;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xD;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;true&lt;/CanExtractSimilar&gt;&#xD;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xD;&#xA;&#x9;&lt;/Column&gt;&#xD;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Column2' Name='preco_produto'&gt;&#xD;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xD;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xD;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xD;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;true&lt;/CanExtractSimilar&gt;&#xD;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xD;&#xA;&#x9;&lt;/Column&gt;&#xD;&#xA;&lt;/Table&gt;" ExtractMetadata="&lt;extract&gt;&lt;row exact='1'&gt;&lt;webctrl tag='div' idx='4' /&gt;&lt;webctrl tag='div' idx='2' /&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='div' /&gt;&lt;webctrl tag='a' idx='1' /&gt;&lt;/row&gt;&lt;column exact='1' name='Column0' attr='href'&gt;&lt;webctrl tag='div' idx='4' /&gt;&lt;webctrl tag='div' idx='2' /&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='div' /&gt;&lt;webctrl tag='a' idx='1' /&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='img' idx='1' /&gt;&lt;/column&gt;&lt;column exact='1' name='Column1' attr='fulltext'&gt;&lt;webctrl tag='div' idx='4' /&gt;&lt;webctrl tag='div' idx='2' /&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='div' /&gt;&lt;webctrl tag='a' idx='1' /&gt;&lt;webctrl tag='div' idx='2' /&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='span' idx='1' /&gt;&lt;/column&gt;&lt;column exact='1' name='Column2' attr='fulltext'&gt;&lt;webctrl tag='div' idx='4' /&gt;&lt;webctrl tag='div' idx='2' /&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='div' /&gt;&lt;webctrl tag='a' idx='1' /&gt;&lt;webctrl tag='div' idx='2' /&gt;&lt;webctrl tag='div' idx='3' /&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='span' idx='2' /&gt;&lt;webctrl tag='font' idx='1' /&gt;&lt;webctrl tag='font' idx='1' /&gt;&lt;/column&gt;&lt;/extract&gt;" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,190" sap2010:WorkflowViewState.IdRef="NExtractData_1" LimitExtractionTo="None" MaximumResults="0" ScopeIdentifier="037be8ce-ad66-4d40-8a14-b78d85daf00e" Version="V5">
+              <uix:NExtractData.Target>
+                <uix:TargetAnchorable BrowserURL="https://www.goofish.com/personal?spm=a21ybx.item.itemHeader.1.3cdc3da6TWvOKI&amp;userId=391299371" DesignTimeRectangle="427, -713, 1707, 62969" DesignTimeScaleFactor="1.100000023841858" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div' parentid='content' tag='DIV' /&gt;" Guid="2658ba9a-458d-4ae1-81ea-29b2e536d018" InformativeScreenshot="aee549fd633b91ef8f576afb82a7e3f8.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Que pechincha! Que pechincha! (de Xianyu)' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive" />
+              </uix:NExtractData.Target>
+            </uix:NExtractData>
+            <ui:InsertDataTable AffectedRecords="{x:Null}" ContinueOnError="{x:Null}" DataTable="[Tabela_Produtos]" DisplayName="Insert" ExistingDbConnection="[db_con]" sap:VirtualizedContainerService.HintSize="416,188" sap2010:WorkflowViewState.IdRef="InsertDataTable_1" TableName="produtos" />
+          </Sequence>
+        </ActivityAction>
+      </uix:NApplicationCard.Body>
+      <uix:NApplicationCard.TargetApp>
+        <uix:TargetApp Area="-8, -8, 2576, 1048" BrowserType="Chrome" IconBase64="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" InformativeScreenshot="50923640aad439071bec5f5f8b062a88.jpg" Selector="&lt;html app='chrome.exe' title='Que pechincha! Que pechincha! (de Xianyu)' /&gt;" Url="https://www.goofish.com/personal?spm=a21ybx.item.itemHeader.1.3cdc3da6TWvOKI&amp;userId=391299371" Version="V2" />
+      </uix:NApplicationCard.TargetApp>
+    </uix:NApplicationCard>
+  </Sequence>
+</Activity>
